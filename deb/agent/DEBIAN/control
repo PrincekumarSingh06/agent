@@ -1,0 +1,8 @@
+Package: agent
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Prince <prince@egmail.com>
+Description: Agent Linux Application
+ A desktop application built with Python and PySide6.
